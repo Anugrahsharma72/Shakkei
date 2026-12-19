@@ -83,3 +83,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Naman Agrawal](https://github.com/iec-bits)
 
 - [Aarav Shah](https://github.com/Aarav471471)
+- [Shivansh Singh](https://github.com/0x-code-ss)
