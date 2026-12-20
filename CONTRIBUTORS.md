@@ -85,3 +85,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Aarav Shah](https://github.com/Aarav471471)
 - [Shivansh Singh](https://github.com/0x-code-ss)
 - [Pratibha Khatri](https://github.com/partyybhaa)
+- [Prakhar Gupta](https://github.com/prakhar81980)
